@@ -26,6 +26,6 @@
 
 - **Portfolio & Projects** – [mikhailkogan.dev](https://mikhailkogan.dev)
 - **LinkedIn** – [linkedin.com/in/mikhail-kogan-platform](https://linkedin.com/in/mikhail-kogan-platform)
-- **CV (PDF)** – [download](https://github.com/mikhailkogan17/mikhailkogan17/releases/latest/download/cv.pdf)
+- **CV (PDF)** – [download](https://github.com/mikhailkogan17/mikhailkogan17/releases/latest/download/Mikhail_Kogan_AI_Global.pdf)
 
 📫 **Open to Applied AI / Forward Deployed Engineer roles:** [mikhailkogan17@gmail.com](mailto:mikhailkogan17@gmail.com)
