@@ -7,7 +7,7 @@
 ### 🤖 Projects
 
 - **[Cycler](https://github.com/mikhailkogan17/cycler)**: coding agent on Claude Code that takes a Linear issue to a reviewed, CI-gated pull request.
-- **[Applygent](https://applygent.mikhailkogan.dev)**: a Mastra workflow scores openings and tailors the CV; a browser agent fills in web forms when the user starts it.
+- **[Applygent](https://applygent.mikhailkogan.dev)**: workflow automation agent with human-in-the-loop. A Mastra workflow with LLM scoring drops weak matches before generating documents; a browser agent completes multi-step web forms when the user starts it.
 - **[EasyOref](https://github.com/mikhailkogan17/easyoref)**: real-time alert agent on LangGraph with RAG-style Q&A that cites its sources. Ran 6 weeks unattended.
 
 ---
