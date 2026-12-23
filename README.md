@@ -1,20 +1,20 @@
 # 👋 Hi, I'm Mikhail
 
-**Applied AI Engineer — AI agents in real workflows.** I take AI agents from an idea to a workflow a team uses every day. 10+ years of production software: led Tinkoff's iOS platform team from 1 to 13 engineers, built an SDK that 7+ retail partners integrated into their apps, and shipped a startup's AI-powered app alone, from first commit to App Store. I also mentor engineers on AI coding tools and agent workflows.
+**Applied AI Engineer | Forward Deployed Engineer.** I build LLM agents and RAG pipelines in TypeScript and Node.js with LangGraph, LangChain, MCP, Claude and OpenAI APIs. 10+ years in production software, including a fintech app with 5M+ installs and an Israeli AI startup. Customer-facing: led an SDK that 7+ enterprise retail clients integrated, and supported their engineers.
 
 ---
 
 ### 🤖 Projects
 
-- **[Cycler](https://github.com/mikhailkogan17/cycler)**: takes a Linear issue to a CI-gated pull request.
-- **[Applygent](https://applygent.mikhailkogan.dev)**: automates a job search in the browser.
-- **[EasyOref](https://github.com/mikhailkogan17/easyoref)**: real-time alert agent on LangGraph.
+- **[Cycler](https://github.com/mikhailkogan17/cycler)**: coding agent on Claude Code that takes a Linear issue to a reviewed, CI-gated pull request.
+- **[Applygent](https://applygent.mikhailkogan.dev)**: a Mastra workflow scores openings and tailors the CV; a browser agent fills in web forms when the user starts it.
+- **[EasyOref](https://github.com/mikhailkogan17/easyoref)**: real-time alert agent on LangGraph with RAG-style Q&A that cites its sources. Ran 6 weeks unattended.
 
 ---
 
 ### 🧱 Technical Focus
 
-- **AI Agents:** TypeScript agents on Claude and other LLMs, Claude Code, LangGraph, Mastra, MCP, tool calling, LangSmith
+- **AI Agents:** TypeScript agents on Claude and other LLMs, Claude Code, LangGraph, LangChain, RAG, Mastra, MCP, tool calling, LangSmith
 - **LLM APIs:** Anthropic, OpenAI, OpenRouter: structured outputs, evals, observability
 - **Backend:** Node.js / TypeScript
 - **Infra:** Docker, Traefik, Tailscale, Raspberry Pi ARM64
